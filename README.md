@@ -146,7 +146,7 @@ Editor/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Manual Installation
 1. Clone or download the repository
@@ -173,6 +173,29 @@ Tools → Auto-Save & Scene Recovery
 - Unity Undo system respected
 - Safe restore workflow to prevent accidental overwrites
 
+### Performance Considerations
+- Auto-save operations use disk I/O and may cause brief stutters during saves
+- Disable auto-save temporarily if experiencing performance issues during critical work
+- The system is interval-based and non-blocking, but large scenes may take longer to backup
+
+### Limitations
+- Only backs up the active open scene; does not backup prefabs, materials, or other assets directly
+- Backups are limited by available disk space
+- This tool cannot recover work lost before it was enabled
+
+### Use at Your Own Risk
+- This tool is provided **AS-IS** with no warranties
+- The developers are **not responsible** for lost work, corrupted saves, or data loss
+- Use this tool at your own discretion
+- **Test thoroughly** before relying on it for critical projects
+
+### Best Practices
+1. Use this tool **alongside version control**, not as a replacement
+2. Keep manual backups of important milestones
+3. Regularly verify backups are being created (check the backup folder)
+4. Monitor your disk space to ensure backups can be stored
+5. Document your scene recovery process
+6. Test restores periodically to ensure they work correctly
 ---
 
 ## Compatibility
